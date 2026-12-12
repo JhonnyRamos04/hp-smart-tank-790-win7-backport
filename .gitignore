@@ -1,0 +1,21 @@
+# Proprietary HP installers and archives (never commit binaries >100MB or vendor files)
+*.exe
+*.cab
+*.msi
+*.mst
+*.zip
+*.7z
+
+# Local extraction, analysis, and generated build outputs
+01-extracted/
+02-analysis/
+03-backport/
+dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
